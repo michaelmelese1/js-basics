@@ -1,0 +1,33 @@
+body{
+    background-color: aliceblue;
+    padding: 0%;
+}
+.signUp-form{
+    display: flex;
+    flex-direction:row ;
+    align-items: center;
+    justify-content: space-around;
+    padding-top: 100px;
+   
+}
+.signupform{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    width: 400px;
+    height: 500px;
+    gap: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px black;
+}
+
+.small-box{
+    border-radius: 9px lightgray;
+}
+.btn{
+    width: 90px;
+    background-color: aliceblue;
+    border-radius:10px aliceblue ;
+}
