@@ -93,52 +93,56 @@
 //    return "Wrong Answer"
 // }
 
-const body = document.body
-body.style.backgroundColor = "gray"
+// const body = document.body
+// body.style.backgroundColor = "gray"
 
-const title = document.createElement("h1")
-title.textContent = "Wellcome to STEM for kids Web Development Program"
-title.style.color = "purple"
-title.style.fontSize = "100px"
-body.append(title)
+// const title = document.createElement("h1")
+// title.textContent = "Wellcome to STEM for kids Web Development Program"
+// title.style.color = "purple"
+// title.style.fontSize = "100px"
+// body.append(title)
 
-const text = document.createElement("p")
-text.textContent = "This wesite is created by kids to practice javascript"
-text.style.fontSize = "25px"
-text.style.color = "skyblue"
-body.append(text)
+// const text = document.createElement("p")
+// text.textContent = "This wesite is created by kids to practice javascript"
+// text.style.fontSize = "25px"
+// text.style.color = "skyblue"
+// body.append(text)
 
-const links1 = document.createElement("a")
-links1.textContent = "🧩 Practice corner "
-links1.href = "Practice.html"
-links1.style.color = "orange"
-links1.style.fontSize = "20px"
-links1.style.textDecoration = "none"
-body.append(links1)
+// const links1 = document.createElement("a")
+// links1.textContent = "🧩 Practice corner "
+// links1.href = "Practice.html"
+// links1.style.color = "orange"
+// links1.style.fontSize = "20px"
+// links1.style.textDecoration = "none"
+// body.append(links1)
 
-const broke = document.createElement("br")
-body.append(broke)
+// const broke = document.createElement("br")
+// body.append(broke)
 
-const links2 = document.createElement("a")
-links2.textContent = "📜 Classrom"
-links2.href = "class.html"
-links2.style.color = "orange"
-links2.style.fontSize = "20px"
-links2.style.textDecoration = "none"
-body.append(links2)
+// const links2 = document.createElement("a")
+// links2.textContent = "📜 Classrom"
+// links2.href = "class.html"
+// links2.style.color = "orange"
+// links2.style.fontSize = "20px"
+// links2.style.textDecoration = "none"
+// body.append(links2)
 
-const broke2 = document.createElement("br")
-body.append(broke2)
+// const broke2 = document.createElement("br")
+// body.append(broke2)
 
-const links3 = document.createElement("a")
-links3.textContent = "🏒 "
-links3.href = "Review.html"
-links3.style.color = "orange"
-links3.style.fontSize = "20px"
-links3.style.textDecoration = "none"
-body.append(links3)
-const broke3 = document.createElement("br")
-body.append(broke3)
-
-
-
+// const links3 = document.createElement("a")
+// links3.textContent = "🏒 "
+// links3.href = "Review.html"
+// links3.style.color = "orange"
+// links3.style.fontSize = "20px"
+// links3.style.textDecoration = "none"
+// body.append(links3)
+// const broke3 = document.createElement("br")
+// body.append(broke3)
+let n = 5
+if (n%2 == 0) {
+    console.log("even")
+}
+else{
+    console.log("odd")
+}

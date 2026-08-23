@@ -1,14 +1,54 @@
 body{
     background-color: aliceblue;
     padding: 0%;
+
+}
+.split1 h1{
+    color: rgb(0, 123, 255);
+    font-size: 90px;
+    padding-left: -10px;
+}
+.split1 h2{
+    padding-left: 30px;
+   
+}
+#split-img{
+    width: 200px;
+    height: 100px;
+}
+.split1{
+    padding-left: 80px;
 }
 .signUp-form{
     display: flex;
     flex-direction:row ;
     align-items: center;
-    justify-content: space-around;
-    padding-top: 100px;
+    justify-content: space-between;
+    padding-top: 0px;
    
+}
+.copyright{
+    padding-top: 150px;
+}
+.signupform h2{
+
+    font-family: cursive;
+    color: gray;
+    font-size: 80px;
+  
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+}
+.card img{
+    padding-top: 15px;
+    width: 100px;
+    height: 80px;
+}
+.card p{
+    color: gray;
 }
 .signupform{
     display: flex;
@@ -16,18 +56,61 @@ body{
     align-items: center;
     justify-content: center;
     background-color: white;
-    width: 400px;
-    height: 500px;
-    gap: 10px;
-    border-radius: 20px;
-    box-shadow: 2px 2px 5px black;
+    width: 500px;
+    height: 790px;
+    gap: 40px;
+
 }
 
 .small-box{
     border-radius: 9px lightgray;
 }
-.btn{
-    width: 90px;
-    background-color: aliceblue;
+#btn{
+    border:solid rgb(0, 123, 255)  ;
+    width: 200px;
+    height: 30px;
+    background-color: rgb(0, 123, 255);
     border-radius:10px aliceblue ;
+    color: white;
+    font-size: 17px;
+    border-radius: 10px;
+}
+#btn:hover{
+    border: solid #1e88ff;
+    background:#1e88ff;
+}
+#fullname{
+  width: 300px;
+  border: 0px;
+  border-bottom:solid 2px gray;
+}
+.email{
+  width: 300px;
+  border: 0px;
+  border-bottom:solid 2px gray;
+}
+#username{
+  width: 300px;
+  border: 0px;
+  border-bottom:solid 2px gray;
+
+}
+#password{
+  width: 300px;  
+  border: 0px;
+  border-bottom:solid 2px gray;
+
+}
+#confirmpassword{
+  width: 300px;
+  border: 0px;
+  border-bottom:solid 2px gray;
+
+}
+.login-link{
+    padding-left: 65px;
+    text-decoration: none;
+}
+.login-link:hover{
+    text-decoration: blue dashed;
 }
